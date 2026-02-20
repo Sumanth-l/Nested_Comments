@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nested Comment System</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <script src="config.js" type="module"></script>
+  <script src="helpers.js" type="module"></script>
+  <script src="index.js" type="module"></script>
+</head>
+<body>
+
+  <div class="container">
+    <div id="commentContainer">
+      <div class="reset-wrapper">
+        <button id="reset">Reset</button>
+      </div>
+      <div class="sub-comments"></div>
+    </div>
+  </div>
+
+  <template id="comment-template">
+    <div class="comment-wrapper">
+      <div class="main-comment">
+     <img
+          src="https://icon-library.com/images/anonymous-icon/anonymous-icon-28.jpg"
+          alt="profile"
+          class="profile-pic"
+        />
+
+        <div class="content">
+          <div class="header">
+            <input type="text" class="username-input hide" placeholder="User name" />
+            <div class="user-info hide">
+              <h3 class="username"></h3>
+            </div>
+          </div>
+
+          <p class="comment-text"></p>
+
+          <div class="footer">
+            <button class="reply hide">Reply</button>
+            <button class="edit hide">Edit</button>
+            <button class="cancel hide">Cancel</button>
+            <button class="submit hide">Post</button>
+            <button class="delete hide">Delete</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="sub-comments"></div>
+    </div>
+  </template>
+
+</body>
+</html>
